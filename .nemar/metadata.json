@@ -1,0 +1,96 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Dian Lyu": {
+      "orcid": "0000-0002-9363-7670",
+      "affiliations": [
+        {
+          "name": "Stanford University School of Medicine",
+          "identifier": "https://ror.org/011pcwc98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "et al. (see Lyu et al. 2025 Nat Neurosci, doi:10.1038/s41593-025-02009-x)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16939708",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41593-025-02009-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000636",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000636",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs, 27 patients (Lyu et al. 2025, Zenodo 16939708)",
+  "license": "CC-BY-4.0 (source); private NEMAR copy",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "2.26 GB (3705 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) recorded with intracranial EEG from 27 patients, formatted in BIDS-iEEG with BrainVision files. It comprises 1852 runs, one per stimulation pair, with responses at bipolar recording pairs z-scored to the pre-stimulus baseline. The data are derived from the Lyu et al. 2025 study of human thalamocortical connectivity (Nature Neuroscience), released on Zenodo (doi:10.5281/zenodo.16939708). Because the responses are trial-averaged and z-scored, they are processed evoked responses rather than continuous raw recordings.",
+  "methods_description": "Single-pulse electrical stimulation evoked responses were trial-averaged per subject, stimulation pair, and bipolar recording pair, and z-scored to the pre-stimulus baseline by the original authors. Epochs span -200 to +2000 ms at 1000 Hz, with stimulation at sample 200. Data were converted to BrainVision float32 files, one run per stimulation pair.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "cortico-cortical evoked potentials"
+    },
+    {
+      "term": "thalamocortical connectivity"
+    },
+    {
+      "term": "electrical stimulation"
+    },
+    {
+      "term": "single-pulse electrical stimulation"
+    },
+    {
+      "term": "effective connectivity"
+    },
+    {
+      "term": "Thalamus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
+    },
+    {
+      "term": "Cerebral Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002540"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+    }
+  ],
+  "source_hash": "a860bb783b6b6257a73077f222d4f44c38f63de7cc6c2a6018435ad86019a5b6"
+}
