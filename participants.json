@@ -1,0 +1,8 @@
+{
+  "source_id": {
+    "Description": "Subject id in the source metaTable (aSubID)"
+  },
+  "n_runs": {
+    "Description": "Number of stimulation sites (runs)"
+  }
+}

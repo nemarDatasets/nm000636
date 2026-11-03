@@ -1,0 +1,24 @@
+# Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs (Lyu et al. 2025)
+
+Private NEMAR copy (BIDS-iEEG, BrainVision) of the time-domain CCEP data released on Zenodo (doi:10.5281/zenodo.16939708,
+CC-BY-4.0; Lyu D. et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x; Stanford).
+
+## Source and conversion
+- `DATA/CCEP/time_domain/CCEP_all_flat_meanTr_cleaned.mat`, variable `zccep_clean` (275,336 x 2201): one trial-averaged
+  cortico-cortical / thalamo-cortical evoked potential per (subject, stimulation pair, bipolar recording pair), z-scored to the
+  pre-stimulus baseline by the authors, rows in `DATA/metaTable.csv` order. Sampling rate 1000 Hz and stimulation at sample 200
+  (epoch -200..+2000 ms) are taken from the authors' scripts (`fs = 1000`, `onset = 200`).
+- One run per (subject, stimulation pair): 1852 runs, 27 subjects; channels = bipolar recording pairs; values are
+  unitless z-scores (channels.tsv units n/a). Traces in the authors' `badChan` list or without finite samples have status bad.
+- Not copied: time-frequency power/ITPC, UMAP inputs and results, figure source data, scripts, surfaces.
+- Signal check: z-scored averaged voltage, symmetric (fraction negative 0.52, median -0.01), power < 10 Hz 0.91 (evoked
+  N1/N2 waveforms); counted as averaged voltage (Bruno's 'keep 1' decision on averaged responses).
+- Recorded time: one averaged epoch per stimulation site, all recording pairs simultaneous: 1852 x 2.201 s = 1.1323 h.
+- Read-back: every BrainVision file re-read equals the float32 source exactly (code/summary.json rt_all=True).
+
+## Licence and access
+Source licence CC-BY-4.0. Private NEMAR copy: do not publish. Access is limited to the depositor and this dataset's NEMAR
+collaborators; everyone else should obtain the data from the Zenodo record.
+
+## Ethics
+The ethics statement of the primary paper is not quoted here (not retrieved); nothing is guessed.

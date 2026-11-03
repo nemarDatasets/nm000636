@@ -1,0 +1,144 @@
+name	x	y	z	size	region_label	yeo7
+lamy1-lamy2	-22.257	-5.61	-16.1792	n/a	AMY	Depth
+lamy2-lamy3	-27.3296	-6.6037	-16.8571	n/a	AMY	Depth
+lamy3-lamy4	-32.2008	-7.6491	-17.4246	n/a	AMY	Depth
+lamy6-lamy7	-47.0589	-10.7545	-19.9958	n/a	MTG	Depth
+lamy7-lamy8	-51.8255	-11.653	-20.9922	n/a	MTG	Default
+lamy8-lamy9	-56.935	-12.6957	-21.7117	n/a	MTG	Depth
+lamy9-lamy10	-62.1239	-13.7069	-22.3491	n/a	MTG	Default
+lath1-lath2	-9.1168	-2.7304	4.683	n/a	antTH	Depth
+lath10-lath11	-52.8646	9.0899	-7.0584	n/a	STG	Limbic
+lath11-lath12	-57.7041	10.513	-8.2326	n/a	STG	Default
+lath2-lath3	-13.8509	-1.4322	3.3339	n/a	antTH	FreeSurfer_Defined_Medial_Wall
+lath3-lath4	-18.555	0.0056	2.0388	n/a	BG	Depth
+lath4-lath5	-23.4178	1.4794	0.7965	n/a	BG	Depth
+lath5-lath6	-28.3212	2.6274	-0.2851	n/a	BG	Depth
+lath6-lath7	-33.2474	3.8372	-1.4112	n/a	BG	Depth
+lath7-lath8	-38.14	5.2552	-2.8474	n/a	CLT	Ventral Attention
+lath8-lath9	-43.0748	6.5738	-4.433	n/a	INS	Ventral Attention
+lath9-lath10	-48.0026	7.7603	-5.863	n/a	INS	Depth
+lphp1-lphp2	-22.123	-38.8462	-1.8229	n/a	HPC	Depth
+lphp10-lphp11	-62.6083	-59.2512	-0.6745	n/a	MTG	Frontoparietal
+lphp2-lphp3	-26.8103	-40.8039	-1.6999	n/a	HPC	Depth
+lphp8-lphp9	-53.6373	-54.9852	-0.9227	n/a	MTG	Ventral Attention
+lphp9-lphp10	-58.1725	-57.1359	-0.7974	n/a	MTG	Ventral Attention
+lpth1-lpth2	-9.5262	-28.1221	3.9791	n/a	pstTH	Depth
+lpth10-lpth11	-53.0714	-10.8362	3.7272	n/a	STG	Ventral Attention
+lpth11-lpth12	-57.9629	-8.7528	3.2318	n/a	STG	Somatomotor
+lpth12-lpth13	-63.012	-6.9334	3.2203	n/a	STG	Somatomotor
+lpth2-lpth3	-14.5302	-26.1155	4.0097	n/a	pstTH	Depth
+lpth3-lpth4	-19.2377	-24.4362	4.0435	n/a	pstTH	Depth
+lpth4-lpth5	-24.0478	-22.6493	4.1809	n/a	pstTH	Depth
+lpth5-lpth6	-29.1388	-20.8887	4.2189	n/a	BG	Depth
+lpth6-lpth7	-33.9267	-19.0853	4.1465	n/a	BG	Depth
+lpth7-lpth8	-38.7214	-17.0699	4.1736	n/a	INS	Ventral Attention
+lpth8-lpth9	-43.5595	-15.0114	4.2002	n/a	INS	Ventral Attention
+lpth9-lpth10	-48.3542	-12.996	4.2272	n/a	STG	Somatomotor
+racc1-racc2	6.6045	44.9849	-7.628	n/a	ACC	Default
+racc10-racc11	13.466	35.8855	17.9923	n/a	ACC	Default
+racc11-racc12	14.2307	34.8744	20.8407	n/a	ACC	Default
+racc12-racc13	14.9955	33.8633	23.6891	n/a	ACC	Default
+racc13-racc14	15.7601	32.8521	26.5323	n/a	ACC	Depth
+racc14-racc15	16.5249	31.841	29.3807	n/a	ACC	Depth
+racc15-racc16	17.2844	30.8301	32.2291	n/a	ACC	Frontoparietal
+racc2-racc3	7.3692	43.9738	-4.7796	n/a	ACC	Default
+racc3-racc4	8.1288	42.9629	-1.9311	n/a	ACC	Default
+racc4-racc5	8.8882	41.9519	0.9121	n/a	ACC	Default
+racc5-racc6	9.6529	40.9408	3.7605	n/a	ACC	Default
+racc6-racc7	10.4177	39.9297	6.6089	n/a	ACC	Default
+racc7-racc8	11.1823	38.9185	9.4521	n/a	ACC	Default
+racc8-racc9	11.9471	37.9074	12.3005	n/a	ACC	Default
+racc9-racc10	12.7066	36.8965	15.149	n/a	ACC	Default
+ramy1-ramy2	21.3485	-6.4929	-18.2837	n/a	AMY	Depth
+ramy2-ramy3	26.4802	-6.508	-19.0181	n/a	AMY	Depth
+ramy3-ramy4	31.6985	-6.2373	-19.8042	n/a	AMY	Depth
+ramy4-ramy5	36.9175	-6.3391	-20.5379	n/a	AMY	FreeSurfer_Defined_Medial_Wall
+ramy6-ramy7	47.204	-7.0746	-21.9244	n/a	MTG	Depth
+ramy7-ramy8	52.2876	-6.5571	-22.9322	n/a	MTG	Depth
+ramy8-ramy9	57.3117	-6.649	-23.5977	n/a	MTG	Default
+ramy9-ramy10	62.3599	-7.0384	-24.1257	n/a	MTG	Default
+rath1-rath2	5.4246	-0.9055	6.4003	n/a	antTH	Depth
+rath10-rath11	43.8101	23.3593	10.3044	n/a	LFC	Ventral Attention
+rath11-rath12	48.2679	25.8401	10.6944	n/a	LFC	Default
+rath12-rath13	52.6898	28.1458	11.287	n/a	LFC	Frontoparietal
+rath13-rath14	56.9821	30.7902	11.7231	n/a	LFC	Frontoparietal
+rath2-rath3	9.6196	1.9745	6.7101	n/a	antTH	Depth
+rath4-rath5	17.838	7.5775	7.473	n/a	BG	Depth
+rath5-rath6	22.3591	10.0932	7.9113	n/a	BG	Depth
+rath6-rath7	26.6899	12.7551	8.4947	n/a	BG	Depth
+rath7-rath8	30.9652	15.6785	9.1003	n/a	INS	Depth
+rath8-rath9	35.2755	18.3375	9.5816	n/a	INS	Ventral Attention
+rath9-rath10	39.5104	20.6872	10.0531	n/a	LFC	Depth
+rmth1-rmth2	-3.166	-18.1167	7.2871	n/a	midTH	Depth
+rmth10-rmth11	41.9173	-11.4704	-0.3854	n/a	INS	Ventral Attention
+rmth11-rmth12	46.7871	-10.6875	-1.1785	n/a	INS	Depth
+rmth12-rmth13	51.8249	-9.6906	-2.328	n/a	STG	Somatomotor
+rmth13-rmth14	57.0403	-8.7613	-3.3047	n/a	STG	Somatomotor
+rmth14-rmth15	62.0847	-7.8021	-4.105	n/a	STG	Somatomotor
+rmth15-rmth16	67.032	-6.9162	-4.7651	n/a	STG	Somatomotor
+rmth2-rmth3	1.8718	-17.436	6.1455	n/a	midTH	Depth
+rmth3-rmth4	6.953	-16.6737	5.0011	n/a	midTH	Depth
+rmth4-rmth5	11.9134	-15.8881	4.3803	n/a	midTH	Depth
+rmth7-rmth8	26.6106	-13.2101	1.9908	n/a	BG	Depth
+rmth8-rmth9	31.8323	-12.9333	1.3784	n/a	BG	Depth
+rmth9-rmth10	37.0442	-12.1761	0.232	n/a	CLT	Depth
+rofc1-rofc2	9.6679	32.8915	-20.4929	n/a	OFC	Depth
+rofc10-rofc11	42.1768	18.9005	10.0591	n/a	LFC	Ventral Attention
+rofc11-rofc12	45.9774	17.2157	13.3725	n/a	LFC	Ventral Attention
+rofc12-rofc13	49.6107	15.5728	16.7103	n/a	LFC	Depth
+rofc13-rofc14	53.3983	14.0572	20.2847	n/a	LFC	Depth
+rofc14-rofc15	57.2818	12.719	23.6893	n/a	SM	Dorsal Attention
+rofc15-rofc16	61.0048	11.35	26.9597	n/a	SM	Dorsal Attention
+rofc2-rofc3	13.1098	31.4518	-16.9091	n/a	OFC	Limbic
+rofc3-rofc4	16.5268	29.7219	-13.3307	n/a	OFC	Depth
+rofc4-rofc5	20.1829	28.1203	-9.7813	n/a	OFC	Limbic
+rofc5-rofc6	23.7564	26.4478	-6.3666	n/a	OFC	Limbic
+rofc7-rofc8	31.0604	23.4797	0.0394	n/a	INS	Frontoparietal
+rofc8-rofc9	34.5796	21.9894	3.2545	n/a	INS	Frontoparietal
+rofc9-rofc10	38.2538	20.551	6.6213	n/a	INS	Depth
+rphp1-rphp2	19.1151	-38.122	1.6786	n/a	HPC	Depth
+rphp10-rphp11	59.8115	-61.8384	-1.6956	n/a	ITG	Dorsal Attention
+rphp2-rphp3	23.5605	-40.7885	1.6732	n/a	HPC	FreeSurfer_Defined_Medial_Wall
+rphp7-rphp8	46.5332	-53.7257	-0.4645	n/a	ITG	Depth
+rphp8-rphp9	50.8177	-56.4932	-0.6737	n/a	ITG	Dorsal Attention
+rphp9-rphp10	55.2533	-59.1779	-1.2008	n/a	ITG	Dorsal Attention
+rpin1-rpin2	45.461	-0.4074	-4.1973	n/a	INS	Depth
+rpin10-rpin11	40.1244	-15.4987	18.1408	n/a	INS	Somatomotor
+rpin11-rpin12	39.5315	-17.1744	20.6251	n/a	LFC	Somatomotor
+rpin12-rpin13	38.9386	-18.85	23.1094	n/a	LFC	Somatomotor
+rpin2-rpin3	44.8681	-2.083	-1.713	n/a	INS	Ventral Attention
+rpin3-rpin4	44.2751	-3.7588	0.766	n/a	INS	Ventral Attention
+rpin4-rpin5	43.6821	-5.4346	3.2451	n/a	INS	Ventral Attention
+rpin5-rpin6	43.0892	-7.1152	5.7296	n/a	INS	Ventral Attention
+rpin6-rpin7	42.4963	-8.7958	8.214	n/a	INS	Somatomotor
+rpin7-rpin8	41.9034	-10.4715	10.6983	n/a	INS	Somatomotor
+rpin8-rpin9	41.3103	-12.1473	13.1774	n/a	INS	Somatomotor
+rpin9-rpin10	40.7173	-13.8231	15.6565	n/a	INS	Somatomotor
+rpth1-rpth2	8.4253	-27.0592	6.7715	n/a	pstTH	Depth
+rpth10-rpth11	52.562	-16.7443	17.1816	n/a	IPL	Somatomotor
+rpth11-rpth12	57.3418	-15.4024	18.183	n/a	SM	Somatomotor
+rpth12-rpth13	62.2228	-14.3393	19.2723	n/a	SM	Ventral Attention
+rpth13-rpth14	67.169	-13.1938	20.313	n/a	SM	Somatomotor
+rpth2-rpth3	13.3562	-26.0805	8.0396	n/a	pstTH	Depth
+rpth3-rpth4	18.4079	-24.9477	9.2648	n/a	pstTH	Depth
+rpth4-rpth5	23.2057	-23.9061	10.4029	n/a	pstTH	Depth
+rpth5-rpth6	27.9392	-22.8597	11.6072	n/a	INS	Depth
+rpth6-rpth7	32.8703	-21.694	12.8706	n/a	INS	Depth
+rpth7-rpth8	37.7334	-20.6729	14.0082	n/a	INS	Somatomotor
+rpth8-rpth9	42.7237	-19.3341	14.94	n/a	IPL	Somatomotor
+rpth9-rpth10	47.7556	-18.0602	16.0969	n/a	IPL	Somatomotor
+rstg1-rstg2	42.1955	14.299	-33.9172	n/a	TP	Limbic
+rstg10-rstg11	62.4883	-19.617	-10.7494	n/a	MTG	Default
+rstg11-rstg12	64.7286	-23.3327	-8.325	n/a	MTG	Default
+rstg12-rstg13	66.9182	-27.1206	-5.8123	n/a	MTG	Default
+rstg13-rstg14	69.3186	-31.0908	-3.2128	n/a	MTG	Default
+rstg14-rstg15	71.8673	-35.1056	-0.5175	n/a	MTG	Default
+rstg15-rstg16	74.2268	-39.025	2.1315	n/a	MTG	Depth
+rstg2-rstg3	44.549	10.5785	-31.3508	n/a	TP	Limbic
+rstg3-rstg4	46.6881	6.8245	-28.741	n/a	TP	Limbic
+rstg4-rstg5	48.8643	3.1184	-26.1314	n/a	TP	Default
+rstg5-rstg6	51.0559	-0.7656	-23.5119	n/a	MTG	Default
+rstg6-rstg7	53.0988	-4.5798	-20.9555	n/a	MTG	Default
+rstg7-rstg8	55.3164	-8.2783	-18.354	n/a	MTG	Default
+rstg8-rstg9	57.7145	-12.0424	-15.886	n/a	MTG	Default
+rstg9-rstg10	60.1398	-15.7768	-13.3653	n/a	MTG	Default

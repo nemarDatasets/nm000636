@@ -1,0 +1,8 @@
+{
+  "region_label": {
+    "Description": "Anatomical label of the recording pair given by the source (JP_label_in)"
+  },
+  "yeo7": {
+    "Description": "Yeo-7 network label of the first recording contact (Yeo7_in1)"
+  }
+}

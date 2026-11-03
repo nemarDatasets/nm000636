@@ -1,0 +1,154 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+LORB1-LORB2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB2-LORB3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB3-LORB4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB4-LORB5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB5-LORB6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB6-LORB7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB7-LORB8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB8-LORB9	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LORB9-LORB10	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LORB10-LORB11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB11-LORB12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LORB12-LORB13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH1-LPTH2	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LPTH2-LPTH3	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LPTH3-LPTH4	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LPTH5-LPTH6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH6-LPTH7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH7-LPTH8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH8-LPTH9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH9-LPTH10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH10-LPTH11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH11-LPTH12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPTH12-LPTH13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN1-LPCN2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN2-LPCN3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN3-LPCN4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN4-LPCN5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN5-LPCN6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN6-LPCN7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN7-LPCN8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN8-LPCN9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN9-LPCN10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LPCN10-LPCN11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY1-LAMY2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY2-LAMY3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY3-LAMY4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY4-LAMY5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY5-LAMY6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY10-LAMY11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY11-LAMY12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LAMY12-LAMY13	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LAMY13-LAMY14	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp1-RpHp2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp2-RpHp3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp4-RpHp5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp5-RpHp6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp6-RpHp7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp7-RpHp8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp8-RpHp9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RpHp9-RpHp10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LMDT1-LMDT2	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LMDT2-LMDT3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LMDT3-LMDT4	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LMDT4-LMDT5	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LMDT5-LMDT6	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LMDT6-LMDT7	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LMDT12-LMDT13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LMDT13-LMDT14	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LMDT14-LMDT15	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB1-RORB2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB2-RORB3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB3-RORB4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB4-RORB5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB5-RORB6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB6-RORB7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB7-RORB8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB8-RORB9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB9-RORB10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB10-RORB11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB11-RORB12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB12-RORB13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB13-RORB14	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RORB14-RORB15	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH1-RPTH2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH2-RPTH3	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+RPTH3-RPTH4	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+RPTH5-RPTH6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH6-RPTH7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH7-RPTH8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH8-RPTH9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH9-RPTH10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH10-RPTH11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH11-RPTH12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPTH12-RPTH13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN1-RIN2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN2-RIN3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN3-RIN4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN4-RIN5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN5-RIN6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN6-RIN7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN7-RIN8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN8-RIN9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN9-RIN10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN10-RIN11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN11-RIN12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN12-RIN13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RIN13-RIN14	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH1-RaTH2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH2-RaTH3	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+RaTH4-RaTH5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH5-RaTH6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH6-RaTH7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH7-RaTH8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH8-RaTH9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH9-RaTH10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH10-RaTH11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RaTH11-RaTH12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN1-LIN2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN2-LIN3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN3-LIN4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN4-LIN5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN5-LIN6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN8-LIN9	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LIN9-LIN10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN10-LIN11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN11-LIN12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN12-LIN13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LIN13-LIN14	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN1-RPCN2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN2-RPCN3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN3-RPCN4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN4-RPCN5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN5-RPCN6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN6-RPCN7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN7-RPCN8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN8-RPCN9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RPCN9-RPCN10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LpHp5-LpHp6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LpHp6-LpHp7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LpHp7-LpHp8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LpHp8-LpHp9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LpHp9-LpHp10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LpHp10-LpHp11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY1-RAMY2	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY2-RAMY3	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY3-RAMY4	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY4-RAMY5	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY5-RAMY6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY6-RAMY7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY7-RAMY8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY8-RAMY9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY9-RAMY10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+RAMY10-RAMY11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH1-LaTH2	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LaTH2-LaTH3	SEEG	n/a	n/a	n/a	1000.0	bad	z-scored trial-averaged CCEP; flagged bad by the authors or empty
+LaTH5-LaTH6	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH6-LaTH7	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH7-LaTH8	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH8-LaTH9	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH9-LaTH10	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH10-LaTH11	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH11-LaTH12	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP
+LaTH12-LaTH13	SEEG	n/a	n/a	n/a	1000.0	good	z-scored trial-averaged CCEP

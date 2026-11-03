@@ -1,0 +1,14 @@
+{
+  "rt_all": true,
+  "n_runs_report": 1852,
+  "hours_report": 1.1322922222222223,
+  "union_hours": 1.1322922222222223,
+  "n_subjects": 27,
+  "n_recordings": 1852,
+  "recording_types": [
+    "epoched"
+  ],
+  "n_traces": 275336,
+  "n_bad_traces_flagged": 10944,
+  "staged_by": "work/dep1103finish/code/conv_lyu.py"
+}
