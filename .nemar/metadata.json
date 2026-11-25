@@ -36,7 +36,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs, 27 patients (Lyu et al. 2025, Zenodo 16939708)",
+  "title": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs",
   "license": "CC-BY-4.0 (source); private NEMAR copy",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",

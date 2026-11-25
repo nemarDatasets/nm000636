@@ -1,8 +1,8 @@
 {
-  "Name": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs, 27 patients (Lyu et al. 2025, Zenodo 16939708)",
+  "Name": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "License": "CC-BY-4.0 (source); private NEMAR copy",
+  "License": "CC-BY-4.0",
   "Authors": [
     "Dian Lyu",
     "et al. (see Lyu et al. 2025 Nat Neurosci, doi:10.1038/s41593-025-02009-x)"
@@ -23,5 +23,9 @@
       "Name": "conv_lyu.py",
       "Description": "dep1103finish lane: zccep_clean -> BrainVision float32 per stimulation site, read-back exact; private NEMAR copy"
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Stanford University Institutional Review Board for human experimentation; written informed consent from all participants (Lyu et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x, PMC12664536)."
   ]
 }
