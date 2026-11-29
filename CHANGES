@@ -1,3 +1,7 @@
+1.0.3 2026-11-29
+  - BrainVision headers: free-text [Comment] section emptied in 1851 file(s) (recorder printout that could hold names).
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-11-29
   - 2026-11-27: README: removed an outdated banner that described this dataset as a private copy not for publication.
   - Authors set to the creator of Zenodo record 10.5281/zenodo.16939708 as the Zenodo API lists it (Lyu, Dian); the second entry "et al. (see Lyu et al. 2025 Nat Neurosci, ...)" was a placeholder, not a person, and is removed.
