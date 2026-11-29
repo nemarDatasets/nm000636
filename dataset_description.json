@@ -4,8 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Dian Lyu",
-    "et al. (see Lyu et al. 2025 Nat Neurosci, doi:10.1038/s41593-025-02009-x)"
+    "Dian Lyu"
   ],
   "HowToAcknowledge": "Cite Lyu D. et al. (2025) Nature Neuroscience, doi:10.1038/s41593-025-02009-x, and Zenodo doi:10.5281/zenodo.16939708.",
   "ReferencesAndLinks": [
@@ -21,10 +20,10 @@
   "GeneratedBy": [
     {
       "Name": "conv_lyu.py",
-      "Description": "dep1103finish lane: zccep_clean -> BrainVision float32 per stimulation site, read-back exact; private NEMAR copy"
+      "Description": "zccep_clean -> BrainVision float32 per stimulation site, read-back exact"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "Stanford University Institutional Review Board for human experimentation; written informed consent from all participants (Lyu et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x, PMC12664536)."
   ]

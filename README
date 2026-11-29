@@ -12,7 +12,7 @@ CC-BY-4.0; Lyu D. et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009
   unitless z-scores (channels.tsv units n/a). Traces in the authors' `badChan` list or without finite samples have status bad.
 - Not copied: time-frequency power/ITPC, UMAP inputs and results, figure source data, scripts, surfaces.
 - Signal check: z-scored averaged voltage, symmetric (fraction negative 0.52, median -0.01), power < 10 Hz 0.91 (evoked
-  N1/N2 waveforms); counted as averaged voltage (Bruno's 'keep 1' decision on averaged responses).
+  N1/N2 waveforms); counted as averaged voltage.
 - Recorded time: one averaged epoch per stimulation site, all recording pairs simultaneous: 1852 x 2.201 s = 1.1323 h.
 - Read-back: every BrainVision file re-read equals the float32 source exactly (code/summary.json rt_all=True).
 
@@ -20,4 +20,4 @@ CC-BY-4.0; Lyu D. et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009
 Source licence: CC-BY-4.0 (Zenodo record doi:10.5281/zenodo.16939708).
 
 ## Ethics
-The ethics statement of the primary paper is not quoted here (not retrieved); nothing is guessed.
+Stanford University Institutional Review Board for human experimentation; written informed consent from all participants (Lyu et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x, PMC12664536), as in EthicsApprovals in dataset_description.json.
