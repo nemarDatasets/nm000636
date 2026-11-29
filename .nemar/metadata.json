@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs",
-  "description": "Trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from intracranial EEG recordings in 27 participants, obtained with electrical stimulation and recording across the human cortex and thalamus. The data are converted to BIDS-iEEG (BrainVision format), with one run per subject and stimulation pair (1852 runs). Each response is a trial-averaged, z-scored derivative of the original recordings (voltage relative to the pre-stimulus baseline), covering -200 to +2000 ms around stimulation. They support mapping of causal thalamocortical connectivity. Source data: Lyu et al. 2025, Nature Neuroscience (doi:10.1038/s41593-025-02009-x); Zenodo doi:10.5281/zenodo.16939708. Ethics: according to the source paper, data collection was approved by the Stanford University Institutional Review Board, with written informed consent from all participants.",
-  "methods_description": "Electrical stimulation was delivered at pairs of sites, and evoked potentials were recorded from bipolar recording pairs. Responses were averaged across trials and z-scored to the pre-stimulus baseline by the original authors. Sampling rate was 1000 Hz, with stimulation at sample 200 of each 2201-sample epoch.",
+  "description": "This dataset provides trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 human participants, obtained with intracranial electrical stimulation and recording. It contains 1852 runs, one per subject and stimulation pair, with bipolar recording pairs as channels and signals z-scored to the pre-stimulus baseline. It is a BIDS-iEEG conversion of the time-domain data released with a study of human thalamocortical connectivity.",
+  "methods_description": "Trial-averaged evoked potentials were z-scored to the pre-stimulus baseline by the original authors. They were sampled at 1000 Hz in epochs from -200 to +2000 ms around stimulation, with stimulation at sample 200. The data are stored as BrainVision float32 files, one run per subject and stimulation pair, with bipolar recording pairs as channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,34 +28,21 @@
     },
     {
       "term": "Electric Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004558"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Thalamus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "effective connectivity"
     },
     {
       "term": "thalamocortical connectivity"
-    },
-    {
-      "term": "Cerebral Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D002540"
-    },
-    {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -97,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "248bccdbc589c8c13182e953b515852ecb9734c94f8e1341f32b5635cdd58b46"
+  "source_hash": "650813e06d3ff27bd901ff0425cd3607fb5dd8c2ef0371f76e4c5290b99c92e3"
 }
