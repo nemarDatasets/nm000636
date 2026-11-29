@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs",
-  "description": "This dataset provides trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 human participants, obtained with intracranial electrical stimulation and recording. It contains 1852 runs, one per subject and stimulation pair, with bipolar recording pairs as channels and signals z-scored to the pre-stimulus baseline. It is a BIDS-iEEG conversion of the time-domain data released with a study of human thalamocortical connectivity.",
-  "methods_description": "Trial-averaged evoked potentials were z-scored to the pre-stimulus baseline by the original authors. They were sampled at 1000 Hz in epochs from -200 to +2000 ms around stimulation, with stimulation at sample 200. The data are stored as BrainVision float32 files, one run per subject and stimulation pair, with bipolar recording pairs as channels.",
+  "description": "This dataset provides trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) recorded with intracranial EEG during direct electrical stimulation in 27 human participants. It contains 1852 runs, one per subject and stimulation pair, with bipolar recording pairs as channels and z-scored averaged voltage traces (-200 to +2000 ms around stimulation). It is a BIDS-iEEG conversion in BrainVision format of the time-domain data released on Zenodo, supporting the mapping of causal thalamocortical connectivity in the human brain.",
+  "methods_description": "Trial-averaged CCEPs were z-scored to the pre-stimulus baseline by the original authors. Data were sampled at 1000 Hz with stimulation at sample 200 of each 2201-sample epoch. Each run corresponds to one stimulation pair, with all bipolar recording pairs recorded simultaneously. The data were converted to BrainVision float32 files, and a read-back check confirmed exact equality with the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,15 +28,13 @@
     },
     {
       "term": "Electric Stimulation",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004558"
     },
     {
       "term": "Thalamus",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
       "term": "effective connectivity"
@@ -84,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "650813e06d3ff27bd901ff0425cd3607fb5dd8c2ef0371f76e4c5290b99c92e3"
+  "source_hash": "f55f441b1fb411d5f1e024745ddcc7cb1f4e9a7b374cedc2d0e8e40926811ceb"
 }
