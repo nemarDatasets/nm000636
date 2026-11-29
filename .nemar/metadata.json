@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs",
-  "description": "Trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 human participants, recorded with intracranial EEG during direct electrical stimulation. The dataset holds 1852 runs, one per stimulation pair, each with z-scored bipolar recording pairs in a 2201 ms epoch sampled at 1000 Hz. It supports mapping of causal cortical and thalamic connectivity in the human brain and is released in BIDS-iEEG format with BrainVision files.",
-  "methods_description": "Trial-averaged evoked potentials were computed per subject, stimulation pair, and bipolar recording pair, then z-scored to the pre-stimulus baseline by the original authors. Epochs span -200 to +2000 ms around stimulation at 1000 Hz. The data were converted from the authors' MATLAB file to BrainVision float32 files, and read-back was verified to be exact.",
+  "description": "Trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from intracranial EEG recordings in 27 human participants, converted to BIDS-iEEG (BrainVision) format. The dataset contains 1852 runs, one per stimulation pair. Each run holds z-scored, baseline-normalized averaged responses across bipolar recording pairs. It supports mapping causal cortical and thalamic connectivity in the human brain.",
+  "methods_description": "Single-pulse electrical stimulation evoked responses were trial-averaged per subject, stimulation pair and bipolar recording pair, then z-scored to the pre-stimulus baseline by the original authors. Epochs span -200 to +2000 ms at 1000 Hz with stimulation at sample 200. Data were converted to BrainVision float32 files, and read-back matched the source exactly.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,18 +27,18 @@
       "term": "cortico-cortical evoked potentials"
     },
     {
-      "term": "electrical stimulation"
-    },
-    {
       "term": "thalamus"
     },
     {
-      "term": "Thalamus",
+      "term": "Electric Stimulation",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004558"
     },
     {
-      "term": "effective connectivity"
+      "term": "brain connectivity"
+    },
+    {
+      "term": "thalamocortical"
     }
   ],
   "related_identifiers": [
@@ -69,7 +69,7 @@
     "ieeg"
   ],
   "sizes": [
-    "2.27 GB (5556 files)"
+    "2.27 GB (5557 files)"
   ],
   "formats": [
     ".eeg",
