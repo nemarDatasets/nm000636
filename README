@@ -3,6 +3,11 @@
 NEMAR BIDS release (BIDS-iEEG, BrainVision) of the time-domain CCEP data released on Zenodo (doi:10.5281/zenodo.16939708,
 CC-BY-4.0; Lyu D. et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x; Stanford).
 
+
+## Citation and contact
+
+Dian Lyu. "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs (Lyu et al. 2025)". https://zenodo.org/records/16939708. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and conversion
 - `DATA/CCEP/time_domain/CCEP_all_flat_meanTr_cleaned.mat`, variable `zccep_clean` (275,336 x 2201): one trial-averaged
   cortico-cortical / thalamo-cortical evoked potential per (subject, stimulation pair, bipolar recording pair), z-scored to the
@@ -21,3 +26,12 @@ Source licence: CC-BY-4.0 (Zenodo record doi:10.5281/zenodo.16939708).
 
 ## Ethics
 Stanford University Institutional Review Board for human experimentation; written informed consent from all participants (Lyu et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x, PMC12664536), as in EthicsApprovals in dataset_description.json.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Stanford University Institutional Review Board for human experimentation; written informed consent from all participants (Lyu et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x, PMC12664536)..
+
+## At a glance
+
+- 27 participant(s); task(s): ccep (conversion is signal-identical; details in Conversion below).
