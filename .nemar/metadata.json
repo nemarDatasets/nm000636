@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs (Lyu et al. 2025)",
-  "description": "This dataset is a BIDS-iEEG (BrainVision) conversion of trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 participants. It contains 1852 runs, one per stimulation pair, with bipolar recording channels z-scored to the pre-stimulus baseline. The data support mapping of causal cortical and thalamic connectivity in the human brain with intracranial electrical stimulation and recording.",
-  "methods_description": "Single-pulse electrical stimulation was delivered at stimulation pairs and responses were recorded intracranially from bipolar channel pairs. Responses were averaged across trials and z-scored to the pre-stimulus baseline by the original authors. Epochs span -200 to +2000 ms at 1000 Hz, with stimulation at sample 200. The values were converted to BrainVision float32 files and checked by exact read-back against the source.",
+  "pipeline_stage": "validated",
+  "title": "Causal Cortical and Thalamic Connections in the Human Brain: trial-averaged CCEPs",
+  "description": "A BIDS-iEEG (BrainVision) conversion of trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 participants undergoing intracranial electrical stimulation and recording. Each run is one averaged epoch per stimulation pair (-200 to +2000 ms around stimulation, 1000 Hz), with z-scored bipolar recording pairs as channels. The data support mapping of causal human thalamocortical and corticocortical connectivity.",
+  "methods_description": "Trial-averaged CCEPs, one per subject, stimulation pair and bipolar recording pair, were z-scored to the pre-stimulus baseline by the original authors. Epochs span -200 to +2000 ms at 1000 Hz with stimulation at sample 200. Data were converted from the authors' MATLAB release to BrainVision float32 files, with 1852 runs across 27 subjects. Traces on the authors' bad-channel list or without finite samples are marked bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,20 +30,30 @@
       "term": "electrical stimulation"
     },
     {
-      "term": "thalamus"
-    },
-    {
-      "term": "effective connectivity"
-    },
-    {
       "term": "Thalamus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
+      "term": "thalamocortical connectivity"
+    },
+    {
+      "term": "effective connectivity"
+    },
+    {
       "term": "Evoked Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Cerebral Cortex",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "single-pulse electrical stimulation"
     }
   ],
   "related_identifiers": [
@@ -55,7 +65,7 @@
     {
       "identifier": "10.1038/s41593-025-02009-x",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000636",
@@ -85,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3172ec9a5164720b42f70c6e328e00e0c97d7cf59ab7e827309d9a5379f334b2"
+  "source_hash": "1e68ffbb25379ceb193aa7536e61e10f426cf35a300f59789cff6a9e7b945a47"
 }
