@@ -1,3 +1,8 @@
+1.0.6 2026-12-02
+  - dataset_description.json and README: removed appended '(Lyu et al. 2025)' suffix from Name and README title to match Zenodo 16939708 ('Causal Cortical and Thalamic Connections in the Human Brain: trial-averaged CCEPs').
+  - README: aligned Citation and contact title with Zenodo 16939708 and corrected the At a glance section reference.
+  - Version in dataset_description.json set to 1.0.6 (was 1.0.5). No data file changed.
+
 1.0.5 2026-12-02
   - Enrichment: Name 'Causal cortical and thalamic connections in the human brain: trial-averaged CCEPs' -> author title.
   - Enrichment: SourceDatasets DOI bare.
