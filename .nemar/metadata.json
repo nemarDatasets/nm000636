@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Causal Cortical and Thalamic Connections in the Human Brain: trial-averaged CCEPs",
+  "title": "Causal Cortical and Thalamic Connections in the Human Brain",
   "description": "A BIDS-iEEG (BrainVision) conversion of trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 participants undergoing intracranial electrical stimulation and recording. Each run is one averaged epoch per stimulation pair (-200 to +2000 ms around stimulation, 1000 Hz), with z-scored bipolar recording pairs as channels. The data support mapping of causal human thalamocortical and corticocortical connectivity.",
   "methods_description": "Trial-averaged CCEPs, one per subject, stimulation pair and bipolar recording pair, were z-scored to the pre-stimulus baseline by the original authors. Epochs span -200 to +2000 ms at 1000 Hz with stimulation at sample 200. Data were converted from the authors' MATLAB release to BrainVision float32 files, with 1852 runs across 27 subjects. Traces on the authors' bad-channel list or without finite samples are marked bad.",
   "license": "CC-BY-4.0",

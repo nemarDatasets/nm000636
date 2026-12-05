@@ -1,5 +1,8 @@
-# Causal Cortical and Thalamic Connections in the Human Brain: trial-averaged CCEPs
+# Causal Cortical and Thalamic Connections in the Human Brain
 
+## What this dataset is
+
+BIDS (raw) iEEG dataset: Causal Cortical and Thalamic Connections in the Human Brain. This deposit contains 27 participant(s); 1852 iEEG recording(s); task(s): ccep. Source record: https://zenodo.org/records/16939708.
 NEMAR BIDS release (BIDS-iEEG, BrainVision) of the time-domain CCEP data released on Zenodo (doi:10.5281/zenodo.16939708,
 CC-BY-4.0; Lyu D. et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x; Stanford).
 
@@ -29,9 +32,13 @@ Stanford University Institutional Review Board for human experimentation; writte
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Stanford University Institutional Review Board for human experimentation; written informed consent from all participants (Lyu et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x, PMC12664536).
 
 ## At a glance
 
 - 27 participant(s); task(s): ccep (conversion is signal-identical; details in Source and conversion above).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `raw`) using conv_lyu.py without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
