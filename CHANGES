@@ -1,3 +1,6 @@
+1.0.8 2026-12-06
+  - events.json: column descriptions added (enrich_events).
+
 1.0.7 2026-12-05
   - set dataset Name (upstream).
   - generated factual overview section from dataset metadata.
