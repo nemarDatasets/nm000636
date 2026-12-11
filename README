@@ -9,7 +9,7 @@ CC-BY-4.0; Lyu D. et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009
 
 ## Citation and contact
 
-Dian Lyu. "Causal Cortical and Thalamic Connections in the Human Brain". https://zenodo.org/records/16939708. This deposit is a signal-identical BIDS conversion of that release.
+Dian Lyu. "Causal Cortical and Thalamic Connections in the Human Brain". https://zenodo.org/records/16939708. This deposit is a preserving BIDS structure BIDS conversion of that release.
 
 ## Source and conversion
 - `DATA/CCEP/time_domain/CCEP_all_flat_meanTr_cleaned.mat`, variable `zccep_clean` (275,336 x 2201): one trial-averaged
@@ -37,8 +37,8 @@ Stanford University Institutional Review Board for human experimentation; writte
 
 ## At a glance
 
-- 27 participant(s); task(s): ccep (conversion is signal-identical; details in Source and conversion above).
+- 27 participant(s); task(s): ccep (conversion is preserving BIDS structure; details in Source and conversion above).
 
 ## Conversion
 
-Converted to BIDS iEEG (`DatasetType`: `raw`) using conv_lyu.py without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+Converted to BIDS iEEG (`DatasetType`: `raw`) using conv_lyu.py preserving BIDS structure. Sidecar sampling frequency: 1000.0 Hz.
