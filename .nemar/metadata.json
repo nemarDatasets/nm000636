@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Causal Cortical and Thalamic Connections in the Human Brain",
-  "description": "This dataset provides intracranial EEG (iEEG) cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 participants, obtained by single-pulse electrical stimulation and organized in BIDS. It contains trial-averaged, baseline z-scored time-domain responses for 1852 stimulation-site runs, with bipolar recording pairs as channels. The data support mapping of causal human thalamocortical and corticocortical connectivity.",
-  "methods_description": "Single-pulse electrical stimulation was delivered at stimulation pairs, and responses were recorded from bipolar iEEG pairs. Epochs span -200 to +2000 ms around stimulation at 1000 Hz, trial-averaged and z-scored to the pre-stimulus baseline by the original authors. Data were converted to BrainVision format as float32 with exact read-back verification.",
+  "description": "This dataset provides a BIDS-formatted (iEEG, BrainVision) release of trial-averaged, baseline z-scored cortico-cortical and thalamo-cortical evoked potentials (CCEPs) recorded in 27 participants. Responses to single-pulse electrical stimulation were recorded at bipolar recording pairs, with one run per stimulation pair (1852 runs). Note that although the BIDS DatasetType is 'raw', the values are unitless z-scored, trial-averaged evoked responses as released by the original authors, not continuous raw recordings. The data support mapping of causal cortical and thalamic connectivity in the human brain.",
+  "methods_description": "Trial-averaged evoked potentials were recorded with intracranial electrodes after single-pulse electrical stimulation, sampled at 1000 Hz in epochs from -200 to 2000 ms around stimulation. Responses were z-scored to the pre-stimulus baseline by the original authors and converted to BrainVision float32 files, one per stimulation site.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,9 +20,6 @@
     "et al. (see Lyu et al. 2025 Nat Neurosci, doi:10.1038/s41593-025-02009-x)": {}
   },
   "keywords": [
-    {
-      "term": "iEEG"
-    },
     {
       "term": "intracranial EEG"
     },
@@ -78,12 +75,14 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7c987f47e0b5930bdc8bb3124904446692c6efd4d9a2d056164f2094ef103cb4"
+  "source_hash": "bd653ae8c5f11304ce4d87df3bfe33522f775ad5be93bfc736650a6259de8b47"
 }
