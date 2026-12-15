@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Causal Cortical and Thalamic Connections in the Human Brain",
-  "description": "This dataset provides a BIDS-formatted (iEEG, BrainVision) release of trial-averaged, baseline z-scored cortico-cortical and thalamo-cortical evoked potentials (CCEPs) recorded in 27 participants. Responses to single-pulse electrical stimulation were recorded at bipolar recording pairs, with one run per stimulation pair (1852 runs). Note that although the BIDS DatasetType is 'raw', the values are unitless z-scored, trial-averaged evoked responses as released by the original authors, not continuous raw recordings. The data support mapping of causal cortical and thalamic connectivity in the human brain.",
-  "methods_description": "Trial-averaged evoked potentials were recorded with intracranial electrodes after single-pulse electrical stimulation, sampled at 1000 Hz in epochs from -200 to 2000 ms around stimulation. Responses were z-scored to the pre-stimulus baseline by the original authors and converted to BrainVision float32 files, one per stimulation site.",
+  "description": "Intracranial EEG dataset of cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 participants, obtained by single-pulse electrical stimulation with simultaneous recording. It contains 1852 trial-averaged CCEP responses, z-scored to the pre-stimulus baseline, with one run per stimulation pair and bipolar recording channels sampled at 1000 Hz. The data support mapping causal connectivity between cortical regions and the thalamus in the human brain.",
+  "methods_description": "Trial-averaged CCEP time-domain responses were z-scored to the pre-stimulus baseline by the original authors. Each epoch spans -200 to +2000 ms around stimulation at 1000 Hz. Channels are bipolar recording pairs, and traces on the authors' bad-channel list or without finite samples are marked bad. The release was converted to BIDS iEEG in BrainVision float32 format, one run per stimulation pair.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,19 @@
   },
   "keywords": [
     {
+      "term": "iEEG"
+    },
+    {
       "term": "intracranial EEG"
     },
     {
       "term": "cortico-cortical evoked potentials"
+    },
+    {
+      "term": "CCEP"
+    },
+    {
+      "term": "single-pulse electrical stimulation"
     },
     {
       "term": "electrical stimulation"
@@ -84,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bd653ae8c5f11304ce4d87df3bfe33522f775ad5be93bfc736650a6259de8b47"
+  "source_hash": "3cd95bf5a2c8a2e8037b5548a41c5ba92f142927c64ad00aa283122755d4a52a"
 }
