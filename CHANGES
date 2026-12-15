@@ -1,2 +1,5 @@
+1.0.2 2026-12-15
+  - Update metadata date.
+
 1.0.1 2026-12-11
   - Curated BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
