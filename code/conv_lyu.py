@@ -9,9 +9,9 @@ authors (status bad). Averaged voltage counts (Bruno's 'keep 1' decision on aver
 Usage: conv_lyu.py <dest tree>   prints CONVERT_DONE on success."""
 import os, sys, csv, json, collections, shutil
 import numpy as np, h5py
-sys.path.insert(0, '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/work/find9/lit/_code')
+sys.path.insert(0, '<PATH_TO_DATA>')
 from bv import wtsv, wjson, write_brainvision
-S = '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/work/open500/src-generic-8/_x/DATA.zip.d/DATA'
+S = '<PATH_TO_DATA>'
 T = sys.argv[1]
 if os.path.exists(T): sys.exit(f'dest exists: {T}')
 os.makedirs(T + '/code')
