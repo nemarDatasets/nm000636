@@ -1,3 +1,8 @@
+1.0.4	2026-12-21
+  - Added official CC-BY-4.0 LICENSE file matching dataset_description.json License.
+  - Updated README with trial-averaged CCEP subset scope, exact counts (27 participants, 0 sessions, 1852 recordings, 1000.0 Hz, 1.1323 h), all 31 per-recording channel counts (75..1152 SEEG), and complete Directory layout matching files on disk.
+  - Aligned code/conv_lyu.py dataset Name/License/Authors and scrubbed internal workspace/lane labels across code/conv_lyu.py, code/summary.json, and derivatives/neuralreport/ (summary.json, report.html); aligned .nemar/metadata.json authors with dataset_description.json and pinned SourceDatasets Version to 4 (Zenodo v4).
+  - Bumped Version to 1.0.4.
 1.0.3	2026-12-20
   - Set dataset_description.json Name to exact Zenodo title (Causal Cortical and Thalamic Connections in the Human Brain) per review.
 
