@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Causal Cortical and Thalamic Connections in the Human Brain",
-  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset of processed cortico-cortical and thalamo-cortical evoked potentials (CCEPs) from 27 participants undergoing single-pulse electrical stimulation. It contains 1852 processed (trial-averaged, baseline z-scored, unitless) evoked responses, one run per stimulation pair, with bipolar recording pairs as channels, sampled at 1000 Hz and epoched from -200 to +2000 ms around stimulation. Although labelled 'raw' following BIDS convention, these are processed averages and not continuous recordings. The data support mapping causal thalamocortical and corticocortical connectivity in the human brain. Derived from the Zenodo release (doi:10.5281/zenodo.16939708) accompanying Lyu et al. 2025, Nature Neuroscience (doi:10.1038/s41593-025-02009-x).",
-  "methods_description": "Single-pulse electrical stimulation was delivered at intracranial sites, and evoked potentials were recorded from bipolar iEEG channel pairs. Trials were averaged and z-scored to the pre-stimulus baseline by the original authors. Epochs span -200 to +2000 ms around stimulation at 1000 Hz. The data were converted to BrainVision float32 files in BIDS-iEEG.",
+  "description": "This dataset contains trial-averaged cortico-cortical and thalamo-cortical evoked potentials (CCEPs) recorded with stereo-EEG (SEEG) during direct electrical stimulation in 27 human participants. It comprises 1,852 recordings, one per stimulation site, with bipolar recording pairs z-scored to the pre-stimulus baseline. The data are a BIDS-iEEG conversion of the trial-averaged time-domain subset of the Zenodo release accompanying a study of human thalamocortical connectivity.",
+  "methods_description": "SEEG recordings were sampled at 1000 Hz. Each epoch spans -200 to +2000 ms around stimulation. Traces were trial-averaged per stimulation pair and bipolar recording pair, then z-scored to the pre-stimulus baseline by the original authors. Data were converted to BrainVision float32 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,16 +20,18 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "cortico-cortical evoked potentials"
     },
     {
-      "term": "electrical stimulation"
+      "term": "Electric Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004558"
     },
     {
       "term": "Thalamus",
@@ -37,12 +39,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
-      "term": "thalamocortical connectivity"
-    },
-    {
-      "term": "Cerebral Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D002540"
+      "term": "effective connectivity"
     }
   ],
   "related_identifiers": [
@@ -81,10 +78,11 @@
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "292734f3a66e621ba6a40f03618459ce52b964585c63bf5d5fdbececcd10a821"
+  "source_hash": "70633f2758a0bf6b45737e958160f5b30b90cb209052c58a2179d7aaabe4eb8a"
 }
