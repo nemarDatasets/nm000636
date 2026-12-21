@@ -1,3 +1,5 @@
+1.0.6	2026-12-21
+  - Formatted integer counts in README without thousands-separator commas (1852 recordings, 275336 traces) and bumped Version to 1.0.6.
 1.0.5	2026-12-21
   - Removed accidentally committed code/__pycache__/ bytecode file and bumped Version to 1.0.5.
 1.0.4	2026-12-21

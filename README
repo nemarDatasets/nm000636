@@ -4,27 +4,27 @@
 
 BIDS (`raw`) iEEG dataset of **trial-averaged CCEPs** (cortico-cortical and thalamo-cortical evoked potentials) converted from the Zenodo v4 release (`doi:10.5281/zenodo.16939708`, CC-BY-4.0; Lyu D. et al. 2025, *Nature Neuroscience*, `doi:10.1038/s41593-025-02009-x`; Stanford University).
 
-- **Subset scope**: This release contains the trial-averaged time-domain CCEP subset (`zccep_clean`, 275,336 traces across 27 participants, 0 sessions, 1,852 BrainVision SEEG recordings, 1000.0 Hz, 1.1323 h, `task-ccep`). Source record: https://zenodo.org/records/16939708 (Version 4).
+- **Subset scope**: This release contains the trial-averaged time-domain CCEP subset (`zccep_clean`, 275336 traces across 27 participants, 0 sessions, 1852 BrainVision SEEG recordings, 1000.0 Hz, 1.1323 h, `task-ccep`). Source record: https://zenodo.org/records/16939708 (Version 4).
 
 ## Citation and contact
 
 Dian Lyu. "Causal Cortical and Thalamic Connections in the Human Brain". https://zenodo.org/records/16939708. This deposit is a BIDS-iEEG conversion of the trial-averaged CCEP subset from that release.
 
 ## Source and conversion
-- `DATA/CCEP/time_domain/CCEP_all_flat_meanTr_cleaned.mat`, variable `zccep_clean` (275,336 x 2201): one trial-averaged cortico-cortical / thalamo-cortical evoked potential per (subject, stimulation pair, bipolar recording pair), z-scored to the pre-stimulus baseline by the authors, rows in `DATA/metaTable.csv` order. Sampling rate 1000 Hz and stimulation at sample 200 (epoch -200..+2000 ms) are taken from the authors' scripts (`fs = 1000`, `onset = 200`).
-- One run per (subject, stimulation pair): 1,852 runs, 27 participants, 0 sessions; channels = SEEG bipolar recording pairs; values are unitless z-scores (`channels.tsv` units `n/a`). Traces in the authors' `badChan` list or without finite samples have status `bad`.
+- `DATA/CCEP/time_domain/CCEP_all_flat_meanTr_cleaned.mat`, variable `zccep_clean` (275336 x 2201): one trial-averaged cortico-cortical / thalamo-cortical evoked potential per (subject, stimulation pair, bipolar recording pair), z-scored to the pre-stimulus baseline by the authors, rows in `DATA/metaTable.csv` order. Sampling rate 1000 Hz and stimulation at sample 200 (epoch -200..+2000 ms) are taken from the authors' scripts (`fs = 1000`, `onset = 200`).
+- One run per (subject, stimulation pair): 1852 runs, 27 participants, 0 sessions; channels = SEEG bipolar recording pairs; values are unitless z-scores (`channels.tsv` units `n/a`). Traces in the authors' `badChan` list or without finite samples have status `bad`.
 - Not copied from upstream: time-frequency power/ITPC matrices, UMAP inputs and results, figure source data, original MATLAB/analysis scripts, and cortical/subcortical surfaces. The BIDS conversion script used to produce this release is retained in `code/conv_lyu.py`.
 - Signal check: z-scored averaged voltage, symmetric (fraction negative 0.52, median -0.01), power < 10 Hz 0.91 (evoked N1/N2 waveforms); counted as averaged voltage.
-- Recorded time: one averaged epoch per stimulation site, all recording pairs simultaneous: 1,852 x 2.201 s = 1.1323 h.
+- Recorded time: one averaged epoch per stimulation site, all recording pairs simultaneous: 1852 x 2.201 s = 1.1323 h.
 - Read-back: every BrainVision file re-read equals the float32 source exactly (`code/summary.json` `rt_all=True`).
 
 ## At a glance
 
 - **Subjects**: 27 (`sub-01`..`sub-27`)
 - **Sessions**: 0
-- **Recordings**: 1,852 BrainVision SEEG recordings (`task-ccep`), 1.1323 hours total (`EpochLength: 2.201` s)
-- **Sampling rate**: 1000.0 Hz (all 1,852 recordings)
-- **Channels per recording (`SEEGChannelCount` across the 1,852 runs)**: 75, 82, 88, 89, 99, 101, 103, 111, 112, 119, 122, 125, 131, 138, 140, 141, 142, 143, 148, 149, 153, 154, 155, 156, 157, 171, 181, 195, 205, 1143, 1152 (31 distinct channel counts; min 75, median 142, max 1152; all channels typed `SEEG`)
+- **Recordings**: 1852 BrainVision SEEG recordings (`task-ccep`), 1.1323 hours total (`EpochLength: 2.201` s)
+- **Sampling rate**: 1000.0 Hz (all 1852 recordings)
+- **Channels per recording (`SEEGChannelCount` across the 1852 runs)**: 75, 82, 88, 89, 99, 101, 103, 111, 112, 119, 122, 125, 131, 138, 140, 141, 142, 143, 148, 149, 153, 154, 155, 156, 157, 171, 181, 195, 205, 1143, 1152 (31 distinct channel counts; min 75, median 142, max 1152; all channels typed `SEEG`)
 
 ## Licence and ethics status
 
