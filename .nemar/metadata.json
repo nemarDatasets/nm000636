@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Causal Cortical and Thalamic Connections in the Human Brain",
-  "description": "A BIDS iEEG derivative containing trial-averaged cortico-cortical evoked potentials (CCEPs) from single-pulse electrical stimulation in 27 participants with intracranial electrodes. It provides baseline z-scored time-domain responses for bipolar recording pairs, converted to BrainVision format from the Zenodo v4 deposit. Raw continuous recordings, individual trials, and time-frequency analyses are not included.",
-  "methods_description": "Intracranial signals were acquired at 1000 Hz with a Nihon Kohden system, with notch filtering at 60, 120 and 180 Hz, artifact exclusion and bipolar re-referencing. Trial-averaged baseline z-scored responses were grouped by participant, stimulation block and stimulated bipolar pair into BrainVision recordings. Electrode coordinates are bipolar midpoints in MNI305 space.",
+  "description": "A BIDS iEEG derivative containing trial-averaged cortico-cortical evoked potentials (CCEPs) from single-pulse electrical stimulation in 27 participants with intracranial electrodes. It provides baseline z-scored time-domain responses for 1852 recordings grouped by participant, stimulation block and stimulated bipolar pair. The data support mapping of causal cortical and thalamic connectivity in the human brain.",
+  "methods_description": "Intracranial signals were acquired at 1000 Hz with a Nihon Kohden system, with notch filtering at 60, 120 and 180 Hz, artifact exclusion and bipolar re-referencing. Trial-averaged responses were baseline z-scored and converted to BrainVision float32 format, with epochs spanning -200 to +2000 ms around stimulation. Electrode coordinates are bipolar midpoints in MNI305 space.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,7 +20,7 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "stereo-EEG"
@@ -31,16 +31,15 @@
     {
       "term": "Electric Stimulation",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004558"
-    },
-    {
-      "term": "thalamocortical connectivity"
     },
     {
       "term": "Thalamus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
+    },
+    {
+      "term": "brain connectivity"
     }
   ],
   "related_identifiers": [
@@ -84,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5c9b9dd07aab89cf82e3b0decaa93570f28945df1f1cd1f98c367d3a9acc35a5"
+  "source_hash": "90177f567ab1aaac57417d3a1b7605e23d45e8d653a1d62e758080d38854135d"
 }
