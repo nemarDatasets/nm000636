@@ -34,3 +34,7 @@ Lyu et al., [Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC12664536/), state
 - `sub-*/ieeg/` contains the BrainVision header (.vhdr), markers (.vmrk), samples (.eeg), iEEG JSON sidecar, channels and events tables for each run. Each participant also has an electrode table and coordinate-system JSON file.
 - `space-Other_electrodes.json` and `task-ccep_events.json` provide shared metadata for electrodes and events.
 - `code/` contains the converter and conversion reports. `derivatives/neuralreport/` contains the quality control report and summary.
+
+## Ethics
+
+The associated paper reports generic IRB approval without naming a specific institutional review board or protocol number.

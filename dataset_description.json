@@ -24,7 +24,7 @@
       "Description": "Converted trial-averaged z-scored responses to BrainVision float32, grouped by participant, block and stimulation pair."
     }
   ],
-  "Version": "1.1.2",
+  "Version": "1.1.3",
   "EthicsApprovals": [
     "Before their involvement, all participants provided written informed consent, and the study protocol was approved by the institutional review board for human experimentation."
   ]
