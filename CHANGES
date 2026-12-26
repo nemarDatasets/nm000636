@@ -1,3 +1,6 @@
+1.1.1	2026-12-26
+  - Document the source MNI305 spatial reference for all 27 electrode tables.
+
 1.1.0	2026-12-26
   - Describe the trial-averaged derivative, source window and events. Quote the paper on consent and approval. Document Nihon Kohden acquisition and participant columns. Remove source identifiers and row indices from conversion outputs.
 

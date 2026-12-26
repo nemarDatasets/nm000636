@@ -16,6 +16,8 @@ The conversion used `zccep_clean` in `DATA/CCEP/time_domain/CCEP_all_flat_meanTr
 
 The source overview describes a window ending at +1000 ms. The converted matrix has 2201 samples per trace. At 1000 Hz with stimulation at zero-based sample 200, the samples span −200 through +2000 ms (2.201 seconds of data). For `task-ccep`, the event `single_pulse_stimulation_average` marks this alignment point at 0.2 seconds. The `stim_contact` column identifies the stimulated pair.
 
+The electrode tables give bipolar midpoint coordinates in millimetres from the MNI fields of the source metadata. The study methods identify MNI305 as the MNI space used for electrode localization.
+
 Each SEEG channel represents a response trace for a bipolar recording pair. Repeated names within a run receive numeric suffixes. The per-run channel counts are 75, 82, 88, 89, 99, 101, 103, 111, 112, 119, 122, 125, 131, 138, 140, 141, 142, 143, 148, 149, 153, 154, 155, 156, 157, 171, 181, 195, 205, 1143 and 1152. Traces flagged in `badChan` or lacking finite samples have status `bad`.
 
 The grouping and export logic is in `code/conv_lyu.py`. It requires the source data and a separate BrainVision writer module (`bv`). The conversion checks in `code/conversion_report.json` compare exported values with the source after float32 conversion. The QC summary is in `derivatives/neuralreport/report.html`.

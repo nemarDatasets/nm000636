@@ -64,11 +64,10 @@ for sub, ch in elec.items():
     dd = f'{T}/{sub}/ieeg'
     wtsv(f'{dd}/{sub}_space-Other_electrodes.tsv', ['name', 'x', 'y', 'z', 'size', 'region_label', 'yeo7'], [[n] + v[:3] + ['n/a'] + v[3:] for n, v in sorted(ch.items())])
     wjson(f'{dd}/{sub}_space-Other_coordsystem.json', {'iEEGCoordinateSystem': 'Other', 'iEEGCoordinateUnits': 'mm',
-          'iEEGCoordinateSystemDescription': 'MNI coordinates of the bipolar recording-pair midpoint as released (metaTable MNIin_coord_*); template variant not stated.'})
-wjson(f'{T}/space-Other_electrodes.json', {'region_label': {'Description': 'Anatomical label of the recording pair given by the source (JP_label_in)'}, 'yeo7': {'Description': 'Yeo-7 network label of the first recording contact (Yeo7_in1)'}})
+          'iEEGCoordinateSystemDescription': 'Bipolar recording-pair midpoint in MNI305 space (metaTable MNIin_coord_*), as described in the study methods.'})
 wjson(f'{T}/task-ccep_events.json', {'stim_contact': {'Description': 'Stimulated bipolar contact pair (source stim_chan)'}})
 wtsv(f'{T}/participants.tsv', ['participant_id', 'n_runs'], [[smap[s], runs_per[smap[s]]] for s in subs])
-for filename in ('participants.json', 'dataset_description.json', 'README.md'):
+for filename in ('participants.json', 'dataset_description.json', 'README.md', 'space-Other_electrodes.json'):
     shutil.copy(os.path.join(os.path.dirname(__file__), '..', filename), T)
 nr = len(rep['runs']); hrs = nr * NT / FS / 3600
 rt_all = nr > 0 and all(r['roundtrip_exact_vs_float32'] for r in rep['runs'])

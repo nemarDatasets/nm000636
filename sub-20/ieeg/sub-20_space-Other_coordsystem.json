@@ -1,5 +1,5 @@
 {
   "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateUnits": "mm",
-  "iEEGCoordinateSystemDescription": "MNI coordinates of the bipolar recording-pair midpoint as released (metaTable MNIin_coord_*); template variant not stated."
+  "iEEGCoordinateSystemDescription": "Bipolar recording-pair midpoint in MNI305 space (metaTable MNIin_coord_*), as described in the study methods."
 }
