@@ -27,3 +27,10 @@ The grouping and export logic is in `code/conv_lyu.py`. It requires the source d
 Lyu et al., [Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC12664536/), state
 
 > Before their involvement, all participants provided written informed consent, and the study protocol was approved by the institutional review board for human experimentation.
+
+## Directory layout
+
+- `dataset_description.json`, `participants.tsv` and `participants.json` describe the dataset and per-participant run counts.
+- `sub-*/ieeg/` contains the BrainVision header (.vhdr), markers (.vmrk), samples (.eeg), iEEG JSON sidecar, channels and events tables for each run. Each participant also has an electrode table and coordinate-system JSON file.
+- `space-Other_electrodes.json` and `task-ccep_events.json` provide shared metadata for electrodes and events.
+- `code/` contains the converter and conversion reports. `derivatives/neuralreport/` contains the quality control report and summary.
