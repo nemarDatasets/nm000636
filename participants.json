@@ -1,5 +1,8 @@
 {
+  "participant_id": {
+    "Description": "Participant label used in this release."
+  },
   "n_runs": {
-    "Description": "Number of stimulation sites (runs)"
+    "Description": "Number of runs grouped by stimulation block and stimulated contact pair."
   }
 }

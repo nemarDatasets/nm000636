@@ -20,5 +20,6 @@
   "iEEGGround": "n/a",
   "ElectricalStimulation": true,
   "ElectricalStimulationParameters": "single pulses at the bipolar pair in events.tsv (stim_contact); see Lyu et al. 2025",
-  "SubjectArtefactDescription": "One trial-averaged epoch (-200 to +2000 ms around stimulation), values z-scored (unitless)."
+  "SubjectArtefactDescription": "One trial-averaged epoch (-200 to +2000 ms around stimulation), values z-scored (unitless).",
+  "Manufacturer": "Nihon Kohden"
 }

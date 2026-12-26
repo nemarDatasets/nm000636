@@ -41,7 +41,7 @@ for (sid, blk, stim), idx in groups.items():
     ok = bool(np.array_equal(np.isnan(back), np.isnan(x))) and float(np.nanmax(np.abs(back - x)) if np.isfinite(x).any() else 0) == 0
     status = ['bad' if (i in bad or not np.isfinite(A[:, i]).any()) else 'good' for i in idx]
     wjson(f'{dd}/{base}.json', {
-        'TaskName': 'ccep', 'TaskDescription': 'Single-pulse electrical stimulation of one bipolar contact pair (cortical or thalamic); responses averaged over trials and z-scored to the pre-stimulus baseline by the authors.',
+        'TaskName': 'ccep', 'Manufacturer': 'Nihon Kohden', 'TaskDescription': 'Single-pulse electrical stimulation of one bipolar contact pair (cortical or thalamic); responses averaged over trials and z-scored to the pre-stimulus baseline by the authors.',
         'SamplingFrequency': FS, 'PowerLineFrequency': 60, 'SoftwareFilters': 'n/a', 'HardwareFilters': 'n/a',
         'RecordingType': 'epoched', 'EpochLength': NT / FS, 'RecordingDuration': NT / FS,
         'SEEGChannelCount': len(names), 'ECOGChannelCount': 0, 'EEGChannelCount': 0, 'EOGChannelCount': 0, 'ECGChannelCount': 0,
@@ -58,8 +58,8 @@ for (sid, blk, stim), idx in groups.items():
         try: c = [round(float(r[f'MNIin_coord_{k}']), 4) for k in (1, 2, 3)]
         except ValueError: c = ['n/a'] * 3
         elec[sub].setdefault(n, c + [r.get('JP_label_in') or 'n/a', r.get('Yeo7_in1') or 'n/a'])
-    rep['runs'].append({'bids': f'{sub}/ieeg/{base}.vhdr', 'source_subject': sid, 'stim_contact': stim, 'n_channels': len(names),
-                        'n_bad': status.count('bad'), 'meta_rows': [idx[0], idx[-1]], 'roundtrip_exact_vs_float32': ok})
+    rep['runs'].append({'bids': f'{sub}/ieeg/{base}.vhdr', 'stim_contact': stim, 'n_channels': len(names),
+                        'n_bad': status.count('bad'), 'roundtrip_exact_vs_float32': ok})
 for sub, ch in elec.items():
     dd = f'{T}/{sub}/ieeg'
     wtsv(f'{dd}/{sub}_space-Other_electrodes.tsv', ['name', 'x', 'y', 'z', 'size', 'region_label', 'yeo7'], [[n] + v[:3] + ['n/a'] + v[3:] for n, v in sorted(ch.items())])
@@ -67,46 +67,15 @@ for sub, ch in elec.items():
           'iEEGCoordinateSystemDescription': 'MNI coordinates of the bipolar recording-pair midpoint as released (metaTable MNIin_coord_*); template variant not stated.'})
 wjson(f'{T}/space-Other_electrodes.json', {'region_label': {'Description': 'Anatomical label of the recording pair given by the source (JP_label_in)'}, 'yeo7': {'Description': 'Yeo-7 network label of the first recording contact (Yeo7_in1)'}})
 wjson(f'{T}/task-ccep_events.json', {'stim_contact': {'Description': 'Stimulated bipolar contact pair (source stim_chan)'}})
-wtsv(f'{T}/participants.tsv', ['participant_id', 'source_id', 'n_runs'], [[smap[s], s, runs_per[smap[s]]] for s in subs])
-wjson(f'{T}/participants.json', {'source_id': {'Description': 'Subject id in the source metaTable (aSubID)'}, 'n_runs': {'Description': 'Number of stimulation sites (runs)'}})
-wjson(f'{T}/dataset_description.json', {
-    'Name': 'Causal Cortical and Thalamic Connections in the Human Brain',
-    'BIDSVersion': '1.10.0', 'DatasetType': 'raw', 'License': 'CC-BY-4.0',
-    'Authors': ['Dian Lyu'],
-    'HowToAcknowledge': 'Cite Lyu D. et al. (2025) Nature Neuroscience, doi:10.1038/s41593-025-02009-x, and Zenodo doi:10.5281/zenodo.16939708.',
-    'ReferencesAndLinks': ['https://doi.org/10.5281/zenodo.16939708', 'https://doi.org/10.1038/s41593-025-02009-x'],
-    'SourceDatasets': [{'URL': 'https://zenodo.org/records/16939708', 'DOI': '10.5281/zenodo.16939708', 'Version': '4'}],
-    'GeneratedBy': [{'Name': 'conv_lyu.py', 'Description': 'zccep_clean -> BrainVision float32 per stimulation site, read-back exact'}]})
+wtsv(f'{T}/participants.tsv', ['participant_id', 'n_runs'], [[smap[s], runs_per[smap[s]]] for s in subs])
+for filename in ('participants.json', 'dataset_description.json', 'README.md'):
+    shutil.copy(os.path.join(os.path.dirname(__file__), '..', filename), T)
 nr = len(rep['runs']); hrs = nr * NT / FS / 3600
 rt_all = nr > 0 and all(r['roundtrip_exact_vs_float32'] for r in rep['runs'])
-open(f'{T}/README', 'w').write(f"""# Causal Cortical and Thalamic Connections in the Human Brain
-
-NEMAR BIDS release (BIDS-iEEG, BrainVision) of the trial-averaged time-domain CCEP subset released on Zenodo (doi:10.5281/zenodo.16939708,
-CC-BY-4.0; Lyu D. et al. 2025, Nature Neuroscience, doi:10.1038/s41593-025-02009-x; Stanford).
-
-## Source and conversion
-- `DATA/CCEP/time_domain/CCEP_all_flat_meanTr_cleaned.mat`, variable `zccep_clean` (275,336 x 2201): one trial-averaged
-  cortico-cortical / thalamo-cortical evoked potential per (subject, stimulation pair, bipolar recording pair), z-scored to the
-  pre-stimulus baseline by the authors, rows in `DATA/metaTable.csv` order. Sampling rate 1000 Hz and stimulation at sample 200
-  (epoch -200..+2000 ms) are taken from the authors' scripts (`fs = 1000`, `onset = 200`).
-- One run per (subject, stimulation pair): {nr} runs, {len(subs)} subjects; channels = bipolar recording pairs; values are
-  unitless z-scores (channels.tsv units n/a). Traces in the authors' `badChan` list or without finite samples have status bad.
-- Not copied: time-frequency power/ITPC, UMAP inputs and results, figure source data, scripts, surfaces.
-- Signal check: z-scored averaged voltage, symmetric (fraction negative 0.52, median -0.01), power < 10 Hz 0.91 (evoked
-  N1/N2 waveforms); counted as averaged voltage.
-- Recorded time: one averaged epoch per stimulation site, all recording pairs simultaneous: {nr} x {NT / FS:.3f} s = {hrs:.4f} h.
-- Read-back: every BrainVision file re-read equals the float32 source exactly (code/summary.json rt_all={rt_all}).
-
-## Licence and access
-Source licence: CC-BY-4.0 (Zenodo record doi:10.5281/zenodo.16939708).
-
-## Ethics
-The ethics statement of the primary paper is not quoted here (not retrieved); nothing is guessed.
-""")
 summ = {'rt_all': rt_all, 'n_runs_report': nr, 'hours_report': hrs, 'union_hours': hrs, 'n_subjects': len(subs), 'n_recordings': nr,
         'recording_types': ['epoched'], 'n_traces': len(meta), 'n_bad_traces_flagged': len(bad), 'staged_by': 'code/conv_lyu.py'}
 wjson(f'{T}/code/summary.json', summ); wjson(f'{T}/code/conversion_report.json', rep)
 shutil.copy(__file__, f'{T}/code/conv_lyu.py')
-print('STAGE lyu8', json.dumps(summ))
+print('Conversion summary', json.dumps(summ))
 if not rt_all: sys.exit(1)
 print('CONVERT_DONE')
