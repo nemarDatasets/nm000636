@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Causal Cortical and Thalamic Connections in the Human Brain",
-  "description": "A BIDS iEEG derivative of trial-averaged cortico-cortical and thalamocortical evoked potentials (CCEPs) elicited by single-pulse electrical stimulation in 27 participants. The dataset contains baseline z-scored time-domain responses for bipolar-referenced SEEG channels, grouped by participant, stimulation block, and stimulated pair, and is converted from Zenodo version 4. It supports investigation of causal connectivity between cortical and thalamic regions in the human brain.",
-  "methods_description": "Intracranial signals were acquired at 1000 Hz with a Nihon Kohden system, notch filtered at 60, 120 and 180 Hz, artifact-excluded and bipolar re-referenced. Trial-averaged baseline z-scored responses (2201 samples spanning -200 to +2000 ms around stimulation) were converted to BrainVision float32 format. Electrode coordinates are bipolar midpoints in MNI305 space.",
+  "description": "A BIDS iEEG derivative of trial-averaged cortico-cortical evoked potentials (CCEPs) from single-pulse electrical stimulation in 27 participants. It converts the time-domain baseline z-scored responses from Zenodo version 4 into BrainVision recordings grouped by participant, stimulation block and stimulated bipolar pair. The data support mapping of causal cortical and thalamic connectivity in the human brain.",
+  "methods_description": "Intracranial signals were acquired at 1000 Hz with a Nihon Kohden system. The original authors applied notch filtering at 60, 120 and 180 Hz, artifact exclusion and bipolar re-referencing. Trial-averaged responses were baseline z-scored and span -200 to +2000 ms around stimulation. Electrode coordinates are bipolar midpoints in MNI305 space.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,7 +23,7 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "stereoelectroencephalography"
+      "term": "stereo-EEG"
     },
     {
       "term": "cortico-cortical evoked potentials"
@@ -40,9 +40,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
-      "term": "Evoked Potentials",
+      "term": "Cerebral Cortex",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002540"
     }
   ],
   "related_identifiers": [
@@ -73,7 +73,7 @@
     "ieeg"
   ],
   "sizes": [
-    "2.27 GB (5557 files)"
+    "2.26 GB (3705 files)"
   ],
   "formats": [
     ".eeg",
@@ -86,5 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f1312ad5d0959e2494a0e7dc4f999b91f50084d0e576bc51a212e107ecff0246"
+  "source_hash": "3ab7bd971a95361c42ddd59b28084d003d98196d9dee8c372611f234b3abc6b3"
 }
