@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000636-blue)](https://doi.org/10.82901/nemar.nm000636)
+
 # Causal Cortical and Thalamic Connections in the Human Brain
 
 This BIDS iEEG derivative contains **trial-averaged CCEPs** from single-pulse electrical stimulation in all 27 participants. It includes the time-domain responses from Zenodo v4. Continuous raw recordings, individual trials, time-frequency matrices, UMAP inputs and results, brain surfaces, cohort tables, figures, figure source data and the authors’ analysis scripts are outside this conversion.
